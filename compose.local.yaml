@@ -1,0 +1,12 @@
+x-local: &local
+  image: confluentinc/cp-kafka:7.3.0
+  entrypoint: []
+  environment:
+    SPARK_HOME: /opt/spark
+    PYSPARK_PYTHON: python3
+  volumes:
+    - ${SPARK_DIST}:/opt/spark:ro
+services:
+  master: *local
+  worker: *local
+  driver: *local

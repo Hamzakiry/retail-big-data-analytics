@@ -1,0 +1,13 @@
+data/
+.deps/
+.venv/
+*.log
+*.err
+__pycache__/
+.env
+.db-pass
+
+*.zip
+check.png
+view.png
+.spark-dist/

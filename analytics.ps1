@@ -1,0 +1,1 @@
+docker compose exec -T driver /opt/spark/bin/spark-submit --master spark://master:7077 --conf spark.driver.host=driver --conf spark.driver.bindAddress=0.0.0.0 --conf spark.cores.max=2 --conf spark.sql.shuffle.partitions=8 --conf spark.sql.files.maxPartitionBytes=16777216 --conf spark.sql.session.timeZone=UTC /lab/analytics.py

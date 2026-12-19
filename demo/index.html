@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Retail Analytics · Hamza Kiry</title>
+<style>
+*{box-sizing:border-box}
+body{color:#18324f;background:white;font:15px/1.5 Arial,sans-serif;margin:0}
+main{max-width:1180px;margin:auto;padding:4%}
+header{font-weight:bold;letter-spacing:2px;color:#315780;font-size:12px;border-bottom:1px solid #bbcbdc;padding-bottom:14px}
+h1,h2{font-family:Georgia,serif;font-weight:400;margin:16px 0 6px;line-height:1.14}
+h1{font-size:clamp(32px,5vw,46px)}h2{font-size:24px}
+p,small,footer{color:#50667d}p{margin:6px 0 20px}
+.filters,.cards,.charts{display:grid;grid-template-columns:2fr 1fr 1fr;gap:18px;margin:22px 0}
+.cards{grid-template-columns:repeat(3,1fr)}.charts{grid-template-columns:1.6fr 1fr;gap:32px}
+label{font-size:14px}
+select{display:block;font:inherit;margin-top:5px;border:1px solid #cad6e1;background:#f4f7fa;color:inherit;border-radius:5px;padding:12px;width:100%}
+article{padding:18px;border:1px solid #dae3ed;border-top:3px solid #2b5689;border-radius:5px;background:#f9fbfd}
+strong{display:block;font:normal clamp(20px,3vw,32px) Georgia;margin-top:10px}
+#bars{display:flex;align-items:end;height:222px;border-bottom:1px solid #b4c2d2;background:repeating-linear-gradient(to top,#ebf1f6 0 1px,transparent 1px 25%);gap:4px}
+button{border:0;cursor:pointer;font:inherit;color:inherit}
+#bars button{background:#376695;flex:1;min-height:3px;min-width:0;padding:0;max-width:95px}
+#bars button:hover,#bars button:focus,#bars button[aria-pressed=true]{background:#0b365e}
+.axis{display:flex;justify-content:space-between;font-size:12px;margin-top:7px}
+output{display:block;font-weight:bold;margin:12px 0;color:#275886}
+progress{accent-color:#356596;width:100%;height:10px;display:block;margin:3px 0 12px}
+#top{font-size:12px;margin-top:14px}
+table{width:100%;text-align:right;border-collapse:collapse;font-size:14px}
+td,th{padding:12px;border-bottom:1px solid #dde6ee}th{background:#f2f5fa}
+footer{margin-top:28px;padding-top:14px;border-top:1px solid #bccbd9;font-size:13px}a{color:#245591}
+@media(max-width:740px){.charts,.cards{grid-template-columns:1fr;gap:10px}.filters{grid-template-columns:1fr 1fr;gap:10px}label:first-child{grid-column:1/-1}article{display:flex;justify-content:space-between;align-items:center;padding:12px;font-size:13px}strong{margin:0}td,th{padding:6px 3px;font-size:12px}#bars{gap:2px}main{padding-top:25px}}
+</style>
+<main><header>HAMZA KIRY &nbsp; / &nbsp; DATA ENGINEERING</header>
+<h1>Retail Analytics</h1><p id="source"></p>
+<div class="filters"><label><span></span><select id="market"></select></label><label><span></span><select id="start"></select></label><label><span></span><select id="end"></select></label></div>
+<div class="cards" aria-live="polite"></div>
+<div class="charts"><section><h2></h2><output></output><div id="bars"></div><div class="axis"></div></section>
+<section><h2></h2><small></small><div id="top"></div></section></div>
+<h2></h2><p id="scope"></p><table></table>
+<footer><a href="https://github.com/Hamzakiry/retail-big-data-analytics">GitHub</a> · <a href="https://doi.org/10.24432/C5CG6D">UCI Online Retail II · Daqing Chen · CC BY 4.0</a></footer></main>
+<script src="demo.js"></script></html>
